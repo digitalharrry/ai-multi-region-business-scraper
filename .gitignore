@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Output data
+output/
+*.json
+*.csv
+*.txt
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
